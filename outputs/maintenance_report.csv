@@ -1,0 +1,2 @@
+tool_availability,total_alarm_count,critical_alarm_count,warning_alarm_count,mean_time_between_alarms,downtime_risk_score,downtime_risk_class,most_common_alarm_type,most_likely_current_root_cause,most_likely_cvd_fault,process_impact
+72.29,821,399,422,2.2,0.4,Normal,Throttle Valve Saturation Alarm,"Vacuum leak, pressure sensor drift, or chamber seal issue",Pressure Control Fault,Pressure error can reduce equipment control margin during the deposition step.
